@@ -1,0 +1,106 @@
+body {
+  /* margin: 0; */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #7b61ff, #9b89ff);
+  color: #fff;
+  margin: 25px; 
+   padding: 25px; 
+}
+
+ .container {
+  padding: 20px;
+  max-width: 400px;
+   margin: auto; 
+  
+} 
+
+/* header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+} */
+
+h1 {
+  font-weight: bold;
+  font-size: xx-large;
+  margin-left: 5px;
+  margin-top: 0px;
+  color: aliceblue;
+}
+
+.menu-icon {
+  font-size: 24px;
+  float: right;
+    width: 40px;
+    height: 28px;
+    top: 100px;
+}
+
+.tagline {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 16px;
+}
+
+.search-bar {
+  display: flex;
+  background: white;
+  border-radius: 30px;
+  padding: 5px 10px;
+  align-items: center;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 10px;
+  border-radius: 30px;
+}
+
+.search-bar button {
+  background: #7b61ff;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  color: #333;
+  border-radius: 20px;
+  text-align: center;
+  padding: 30px 20px;
+  margin: 20px 0;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.button {
+  background: white;
+  color: #333;
+  padding: 15px;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+#set{
+    border-radius: 90px 90px;
+    box-sizing: border-box;
+    border: none;
+    width: 200px;
+    height: 50px;
+    background-color: rgba(115, 255, 0, 0.884);
+    font-size: 20px;
+    float: right;
+    
+}
